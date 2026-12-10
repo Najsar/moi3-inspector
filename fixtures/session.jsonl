@@ -1,0 +1,2 @@
+{"schema_version":1,"session_id":"synthetic-session","boot_id":"synthetic-boot","seq":1,"ts_utc":"2026-01-01T00:00:00Z","monotonic_ms":0,"source":"fixture","type":"heartbeat","payload":{}}
+{"schema_version":1,"session_id":"synthetic-session","boot_id":"synthetic-boot","seq":2,"ts_utc":"2026-01-01T00:00:05Z","monotonic_ms":5000,"source":"fixture","type":"metric","payload":{"cpu_percent":12,"memory_percent":35}}

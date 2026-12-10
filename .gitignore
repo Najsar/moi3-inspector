@@ -1,0 +1,16 @@
+/dist/
+/bin/
+*.log
+*.zip
+*.img
+*.bin
+*.dump
+*.pcap*
+.env
+.env.*
+!/fixtures/*.jsonl
+/node_modules/
+/web/node_modules/
+/web/dist/
+/local-data/
+/captures/
