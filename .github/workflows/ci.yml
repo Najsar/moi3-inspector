@@ -8,16 +8,20 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7.0.1
         with:
-          go-version: '1.26.x'
+          persist-credentials: false
+      - uses: actions/setup-go@v7.1.0
+        with:
+          go-version-file: go.mod
+      - run: go version
       - run: test -z "$(gofmt -l cmd internal)"
       - run: go vet ./...
       - run: go test -race ./...
       - run: go run ./cmd/inspector -input fixtures/session.jsonl
-      - run: make build-arm64
-      - uses: actions/upload-artifact@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends qemu-user
+      - run: make emulator-test
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: inspector-linux-arm64-development
           path: dist/inspector-linux-arm64

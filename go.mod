@@ -1,3 +1,3 @@
 module github.com/Najsar/moi3-inspector
 
-go 1.23
+go 1.27.5

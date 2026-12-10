@@ -13,7 +13,7 @@ Independent, open-source diagnostics and observability research for Volkswagen G
 Experimental HMI, cameras, vehicle telemetry and DSP integration are future research, not supported features.
 
 ## Development
-Install Go 1.26 or compatible toolchain, then:
+Install the Go version specified in `go.mod`, then:
 ```sh
 go test ./...
 go run ./cmd/inspector -input fixtures/session.jsonl
@@ -23,6 +23,7 @@ make build-arm64
 The ARM64 build is a development artifact, **not an installation package**. Do not execute it on a vehicle without a verified supported execution path, rollback plan and stationary tests.
 
 ## Documentation
+- [ARM64 emulation](emulator/README.md)
 - [Architecture](docs/architecture.md)
 - [Research and compatibility](research/README.md)
 - [Roadmap](docs/roadmap.md)
