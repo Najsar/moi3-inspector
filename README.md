@@ -4,6 +4,27 @@ Independent, open-source diagnostics and observability research for Volkswagen G
 
 **Status: early research. No supported in-vehicle installation yet.** The current scaffold validates synthetic diagnostic records on a development computer. Hardware, firmware, execution permissions and USB support must be verified per unit.
 
+## Milestone 1
+
+Milestone 1 records one local userspace HMI bench. Launch helpers live in the [userspace HMI bench](emulator/hmi-userspace/README.md). Facts, known limits, decisions and hypotheses from that bench are in [Progress](docs/progress.md).
+
+The image below is a local bench capture. It is not a vehicle compatibility claim.
+
+![Local userspace HMI bench window moi3-hmi-gl showing the trip view](docs/media/milestone-1-hmi.png)
+
+Visible in this capture: window title `moi3-hmi-gl`, clock `0:26`, climate bar `21.0°C`, `CLIMA` and `AUTO`, and the trip view with `Since start`, `Long-term`, and `Since refuel`. No VIN is visible.
+
+### Facts
+
+- This repository contains the local userspace HMI bench sources merged in [pull request 3](https://github.com/Najsar/moi3-inspector/pull/3).
+- One published screenshot shows the local bench window described above.
+
+### Limits
+
+- Firmware, `system.img`, unpacked OEM trees, logs, and other captures stay outside Git.
+- This capture shows one local bench window. It does not document a vehicle installation.
+- A visible HMI window on this bench does not establish vehicle compatibility.
+
 ## Goals
 - Diagnose black screens, slow startup, sleep/wake failures and performance regressions.
 - Autonomous read-only collection, bounded USB storage, session history and offline export.

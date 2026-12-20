@@ -2,7 +2,17 @@
 
 This directory contains the local launch helpers, GL/EGL shims, and synthetic DSI/RSI services used to open the HMI window under `qemu-aarch64`.
 
-Firmware, `system.img`, unpacked OEM trees, NME libraries, logs, and captures are not part of this repository. Supply those from a lawful local copy. Do not commit them.
+Firmware, `system.img`, unpacked OEM trees, NME libraries, logs, and other captures are not part of this repository. Supply those from a lawful local copy. Do not commit them. The one published screenshot of the local bench window is [`docs/media/milestone-1-hmi.png`](../../docs/media/milestone-1-hmi.png).
+
+## Observed window
+
+One local bench run showed this window. The capture is a local screenshot. It is not a vehicle compatibility claim.
+
+![Local userspace HMI bench window moi3-hmi-gl showing the trip view](../../docs/media/milestone-1-hmi.png)
+
+Visible in this capture: window title `moi3-hmi-gl`, clock `0:26`, climate bar `21.0°C`, `CLIMA` and `AUTO`, and the trip view with `Since start`, `Long-term`, and `Since refuel`. No VIN is visible.
+
+Facts and remaining limits: [progress](../../docs/progress.md).
 
 ## Build
 
