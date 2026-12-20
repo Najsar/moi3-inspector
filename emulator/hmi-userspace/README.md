@@ -2,7 +2,15 @@
 
 This directory contains the local launch helpers, GL/EGL shims, and synthetic DSI/RSI services used to open the HMI window under `qemu-aarch64`.
 
-Firmware, `system.img`, unpacked OEM trees, NME libraries, logs, and captures are not part of this repository. Supply those from a lawful local copy. Do not commit them.
+Firmware, `system.img`, unpacked OEM trees, NME libraries, logs, and other captures are not part of this repository. Supply those from a lawful local copy. Do not commit them. The one published screenshot of the local bench run is [`docs/media/milestone-1-hmi.png`](../../docs/media/milestone-1-hmi.png).
+
+## Bench result
+
+On this development computer the userspace bench boots the OEM HMI, opens one window, reaches the home screen, and accepts pointer interaction. The status clock runs after launch, and the climate bar shows the front temperature supplied by the local HVAC registry. The screenshot illustrates that run. These results come from this computer only. Vehicle compatibility remains unestablished.
+
+![Userspace HMI bench running the OEM HMI on a development computer](../../docs/media/milestone-1-hmi.png)
+
+Facts and remaining limits: [progress](../../docs/progress.md).
 
 ## Build
 
