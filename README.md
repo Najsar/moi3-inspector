@@ -24,6 +24,8 @@ The ARM64 build is a development artifact, **not an installation package**. Do n
 
 ## Documentation
 - [ARM64 emulation](emulator/README.md)
+- [Userspace HMI bench](emulator/hmi-userspace/README.md)
+- [Progress](docs/progress.md)
 - [Architecture](docs/architecture.md)
 - [Research and compatibility](research/README.md)
 - [Roadmap](docs/roadmap.md)

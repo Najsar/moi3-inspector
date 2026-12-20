@@ -6,4 +6,4 @@
 - P3: investigate startup failures with evidence, RCA and regression tests; report findings to the vendor.
 - P4+: separately evaluate optional HMI, telemetry, audio and camera feasibility. No interference with OEM or safety-critical functionality.
 
-No vehicle installation is supported today.
+A local userspace HMI window has been observed on one bench. That observation is not vehicle compatibility. No vehicle installation is supported today. See [progress](progress.md).

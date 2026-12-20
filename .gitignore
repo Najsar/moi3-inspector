@@ -14,3 +14,9 @@
 /web/dist/
 /local-data/
 /captures/
+/emulator/software/
+/emulator/hmi-userspace/build/
+*.ppm
+*.core
+__pycache__/
+*.pyc

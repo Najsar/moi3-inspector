@@ -1,0 +1,11 @@
+#!/bin/sh
+# Run the vendor aarch64 JVM under qemu-aarch64. Firmware stays outside Git.
+set -eu
+SYS=${MOI3_SYSROOT:?set MOI3_SYSROOT to the read-only system root}
+GUEST_PRELOAD=${LD_PRELOAD-}
+GUEST_LIBPATH=${LD_LIBRARY_PATH-}
+unset LD_PRELOAD
+exec qemu-aarch64 -L "$SYS" \
+  -E LD_PRELOAD="$GUEST_PRELOAD" \
+  -E LD_LIBRARY_PATH="/lge-gl:/lib64:/usr/lib64:/usr/lib:/lge/hmi/libs:/lge/app_ro/lib64:/lge/app_ro/lib64/sdars:/lge/app_rw/lib64:/lge/hmi/jvm/lib/aarch64/jli:/lge/hmi/jvm/lib/aarch64:${GUEST_LIBPATH}" \
+  /lge/hmi/jvm/bin/java "$@"
